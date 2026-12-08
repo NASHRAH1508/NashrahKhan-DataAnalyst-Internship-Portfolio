@@ -1,0 +1,5 @@
+Column,Q1,Q3,IQR,Lower_Bound,Upper_Bound,Outlier_Count,Action
+Age,30.0,53.0,23.0,-4.5,87.5,0,Retained for investigation
+Quantity,3.0,8.0,5.0,-4.5,15.5,0,Retained for investigation
+Unit_Price,13895.7225,37512.3825,23616.66,-21529.267499999998,72937.3725,0,Retained for investigation
+Total_Sales,47066.6325,203722.8825,156656.25,-187917.7425,438707.2575,19,Retained for investigation

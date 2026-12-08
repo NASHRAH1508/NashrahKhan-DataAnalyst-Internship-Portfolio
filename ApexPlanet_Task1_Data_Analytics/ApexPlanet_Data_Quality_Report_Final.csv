@@ -1,0 +1,15 @@
+Column,Data_Type,Missing_Values,Missing_Percentage,Unique_Values
+Order_ID,object,0,0.0,992
+Order_Date,object,0,0.0,342
+Customer_ID,object,0,0.0,947
+Customer_Name,string,0,0.0,425
+Age,float64,0,0.0,48
+Gender,string,0,0.0,2
+City,string,0,0.0,9
+Product,string,0,0.0,6
+Category,string,0,0.0,5
+Quantity,int64,0,0.0,10
+Unit_Price,float64,0,0.0,1000
+Total_Sales,float64,0,0.0,1000
+Age_Missing_Flag,bool,0,0.0,2
+Duplicate_Order_ID_Flag,bool,0,0.0,2

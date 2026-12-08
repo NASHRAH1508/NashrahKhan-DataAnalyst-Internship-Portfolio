@@ -1,0 +1,15 @@
+Variable,Data_Type,Description,Business_Relevance
+Order_ID,object,Unique order identifier; repeated IDs flagged,Track orders and investigate repeated identifiers
+Order_Date,object,Date when order was placed,Analyze sales trends over time
+Customer_ID,object,Customer identifier,Track customer transactions
+Customer_Name,string,Name of customer,Identify customer records
+Age,float64,Age of customer; missing values filled with median,Understand customer demographics
+Gender,string,Gender of customer,Analyze customer demographics
+City,string,Customer city; missing values labelled Unknown,Analyze geographical sales patterns
+Product,string,Purchased product,Identify popular products
+Category,string,Product category,Compare sales across categories
+Quantity,int64,Number of units purchased,Measure product demand
+Unit_Price,float64,Price per unit,Analyze product pricing
+Total_Sales,float64,Total sales amount,Measure business revenue
+Age_Missing_Flag,bool,Indicates whether original Age was missing,Track imputed demographic information
+Duplicate_Order_ID_Flag,bool,Indicates whether Order_ID is repeated,Support order identifier validation

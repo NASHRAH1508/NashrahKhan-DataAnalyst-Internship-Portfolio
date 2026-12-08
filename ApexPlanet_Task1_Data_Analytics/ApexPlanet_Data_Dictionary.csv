@@ -1,0 +1,13 @@
+Variable,Data_Type,Description,Business_Relevance
+Order_ID,object,Unique order identifier,Helps track and identify orders
+Order_Date,object,Date when the order was placed,Helps analyze sales trends over time
+Customer_ID,object,Unique customer identifier,Helps track customer transactions
+Customer_Name,object,Name of the customer,Helps identify customer records
+Age,float64,Age of the customer,Helps understand customer demographics
+Gender,object,Gender of the customer,Helps analyze customer demographics
+City,object,City where the customer is located,Helps identify geographical sales patterns
+Product,object,Name of the purchased product,Helps identify popular products
+Category,object,Category of the purchased product,Helps compare sales across categories
+Quantity,int64,Number of units purchased,Helps measure product demand
+Unit_Price,float64,Price per unit of the product,Helps analyze product pricing
+Total_Sales,float64,Total sales amount of the order,Helps measure business revenue
